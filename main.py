@@ -2,6 +2,7 @@
 
 Exactly three words, written to /output/entry.txt
 for the pairwise AI judge.
+Revised after a local run: the line is unchanged, only this note added.
 """
 import os
 
